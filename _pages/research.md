@@ -35,9 +35,24 @@ author_profile: true
     </p>
     </details>
 
+  *Presented at (including by co-author):  Paris Environmental Economics Workshop, CESifo Area conference on Energy and Climate Economics, LSE/Imperial Workshop in Environmental Economics, Leuven Summer Event, Transatlantic Seminar on Environmental and Energy Economics, University of the Basque Country, Le Havre University, UPEC workshop on the economics of air pollution, EEA 2026, WCERE 2026*
+
+
+
 * __The Value of Clean Air: Health and Human Capital after the Coal Phase-Out__, with Lucie Gadenne (QMUL and IFS), Bobbie Upton (IFS) and Rodrigo Toneto (QMUL)
 
+  *Presented at (including by co-author): LSE-IFS workshop, Paris II, Sussex U, KU Leuven, New Developments in the Economics of Air Pollution Workshop*
+
 * __Building Bike Lanes, Changing Commutes?__, with Léa Bou-Sleiman (NUS) and Corentin Trévien (INSEE)
+   <details>
+    <summary> Abstract: </summary>
+    <br>
+    <p align="justify"> Many European cities have expanded cycling infrastructure (cycling lanes and tracks) over the past decade to encourage a shift away from polluting transport modes toward cycling. To what extent does cycling infrastructure affect commuting modes? We study this question in the context of Paris, where cycling infrastructure density has increased by 60% since 2017 and bike commuting has nearly doubled. We exploit restricted-access census survey data with geocoded commuting flows. In a reduced-form exercise, we compare mode choices of individuals exposed to an increase in cycling infrastructure in their neighbourhood of residence or along their commute itineraries, relative to those unexposed or less exposed. A 10% increase in cycling infrastructure coverage near home increases the propensity to commute by bike by 2% in the first year of exposure, and on average by  0.7% per year of exposure. Exposure along the entire commute itinerary also increases cycling. The effect is not driven by changes in neighbourhood composition. Preliminary work suggests that new bike commutes primarily displace commutes by motorcycle and public transport. 
+     </p>
+    </details>
+    
+  *Presented at (including by co-author): NUS, IEB Workshop on Urban Economics*
+
     
 ## Peer-reviewed publications 
 
@@ -84,7 +99,7 @@ author_profile: true
 
 
 ## Policy publications
-* [Exposure to air pollution in England, 2003–23](https://ifs.org.uk/publications/exposure-air-pollution-england-2003-23), with Lucie Gadenne, Rodrigo Toneto and Bobbie Upton, IFS Report, December 2024. __Media Coverage__: [The Independent](https://www.independent.co.uk/climate-change/news/research-england-institute-for-fiscal-studies-world-health-organisation-covid-b2659805.html)
+* [Exposure to air pollution in England, 2003–23](https://ifs.org.uk/publications/exposure-air-pollution-england-2003-23), with Lucie Gadenne, Rodrigo Toneto and Bobbie Upton, IFS Report, December 2024. __Media Coverage__: [The Guardian](https://www.theguardian.com/environment/2026/oct/19/andy-burnham-government-inquiry-unequal-health-impacts-air-pollution), [The Independent](https://www.independent.co.uk/climate-change/news/research-england-institute-for-fiscal-studies-world-health-organisation-covid-b2659805.html)
    
 * [The Energy and Climate Crisis Facing Europe: How to Strike the Right Balance](https://freepolicybriefs.org/2022/05/24/energy-climate-crisis-europe/), with Julius Andersson, FREE Policy Brief, May 2022
   
